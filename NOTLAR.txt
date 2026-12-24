@@ -1,0 +1,18 @@
+TEDxŞehremini Anadolu Lisesi Youth - Re:Verse (v4 - Ayrı Konuşmacı Sayfaları)
+=============================================================================
+Sayfalar:
+- index.html                   (Ana Sayfa)
+- konusmacilar.html            (Konuşmacılar listesi)
+- hakkinda.html                (Hakkında ve etkinlik bilgileri)
+- konusmacilar/<isim>.html     (Her konuşmacının kendi detay sayfası)
+
+Fotoğraflar:
+Konuşmacı fotoğraflarını 'images' klasörüne şu isimlerle ekleyin:
+- burak-aydin.jpg
+- mert-tanal.jpg
+- zeynep-gayhan.jpg
+- ali-osman-buyukkarabacak.jpg
+- yunus-kocaoglu.jpg
+- dogan-erbahar.jpg
+- burak-seven.jpg
+- murat-aygen.jpg
