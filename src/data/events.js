@@ -1,4 +1,4 @@
-/* =====================  BURAYI DÜZENLE  ===================== */
+/* ===================== EVENT CONFIGURATION ===================== */
 export const EVENT_LOCATION = "Şehremini Anadolu Lisesi Youth";
 export const EVENT_THEME = "Re:Verse";
 export const EVENT_VENUE = "Pertevniyal Lisesi Konferans Salonu";
@@ -11,8 +11,8 @@ export const EVENTS = [
     date: "2027-01-16T13:15",
     place: EVENT_VENUE,
     speaker: "Burak Aydın",
-    role: "Zorlu Holding",
-    cat: "Teknoloji & İnsan",
+    role: "Zorlu Holding Teknoloji, Savunma ve Dijital İş Geliştirme Grup Başkanı",
+    cat: "Yapay Zeka ve Yönetim",
     photo: "images/burak-aydin.jpg"
   },
   {
@@ -22,8 +22,8 @@ export const EVENTS = [
     date: "2027-01-16T15:20",
     place: EVENT_VENUE,
     speaker: "Murat Aygen",
-    role: "Oyuncu / Sanatçı",
-    cat: "Sanat & Kültür",
+    role: "Oyuncu ve Yazar",
+    cat: "Sanat ve Medya",
     photo: "images/murat-aygen.jpg"
   },
   {
@@ -33,8 +33,8 @@ export const EVENTS = [
     date: "2027-01-16T11:05",
     place: EVENT_VENUE,
     speaker: "Prof. Dr. Doğan Erbahar",
-    role: "Akademisyen",
-    cat: "Bilim & Akademi",
+    role: "Doğuş Üniversitesi Mühendislik ve Doğa Bilimleri Fakültesi Dekanı",
+    cat: "Modern Fizik",
     photo: "images/dogan-erbahar.jpg"
   },
   {
@@ -44,8 +44,8 @@ export const EVENTS = [
     date: "2027-01-16T11:55",
     place: EVENT_VENUE,
     speaker: "Op. Dr. Mert Tanal",
-    role: "Genel Cerrahi Uzmanı",
-    cat: "Tıp & Bilim",
+    role: "Genel Cerrahi Uzmanı ve Akademisyen",
+    cat: "Kişisel Gelişim",
     photo: "images/mert-tanal.jpg"
   },
   {
@@ -55,20 +55,31 @@ export const EVENTS = [
     date: "2027-01-16T13:40",
     place: EVENT_VENUE,
     speaker: "Yunus Kocaoğlu",
-    role: "Konuşmacı",
-    cat: "Girişimcilik",
+    role: "Overtech Bilgi Teknolojileri Kurucu Ortağı ve Pavo Finansal Teknoloji Çözümleri CTO’su",
+    cat: "Finans ve Yönetim",
     photo: "images/yunus-kocaoglu.jpg"
   },
   {
     id: 6,
     slug: "zeynep-gayhan",
     title: "Sağlıkta “normal” kime göre?",
-    date: "2027-01-16T14:05",
+    date: "2027-01-16T17:00",
     place: EVENT_VENUE,
     speaker: "Dr. Zeynep Gayhan",
-    role: "Doktor / Akademisyen",
-    cat: "Tıp & Bilim",
+    role: "Doktor, İçerik Üreticisi ve Cinsiyet Eşitliği Savunucusu",
+    cat: "Tıpta Cinsiyet Eşitliği",
     photo: "images/zeynep-gayhan.jpg"
+  },
+  {
+    id: 7,
+    slug: "jale-balci",
+    title: "Konuşma başlığı yakında",
+    date: "2027-01-16T14:05",
+    place: EVENT_VENUE,
+    speaker: "Jale Balcı",
+    role: "Şef ve Yazar",
+    cat: "Gastronomi",
+    photo: "images/jale-balci.jpg"
   },
   {
     id: 8,
@@ -77,8 +88,8 @@ export const EVENTS = [
     date: "2027-01-16T16:35",
     place: EVENT_VENUE,
     speaker: "Burak Seven",
-    role: "Konuşmacı",
-    cat: "İlham & Deneyim",
+    role: "Mühendis, Eğitimci",
+    cat: "Teknoloji ve Eğitim",
     photo: "images/burak-seven.jpg"
   },
   {
@@ -88,8 +99,8 @@ export const EVENTS = [
     date: "2027-01-16T17:25",
     place: EVENT_VENUE,
     speaker: "Ali Osman Büyükkarabacak",
-    role: "Konuşmacı",
-    cat: "Girişimcilik & İlham",
+    role: "Girişimci, Şehremini Anadolu Lisesi Mezunu",
+    cat: "Girişimcilik",
     photo: "images/ali-osman-buyukkarabacak.jpg"
   },
   {
@@ -99,9 +110,20 @@ export const EVENTS = [
     date: "2027-01-16T14:55",
     place: EVENT_VENUE,
     speaker: "Hatice Kübra Çiçek",
-    role: "Mezun",
-    cat: "-",
+    role: "Georgia Tech Öğrencisi, Şehremini Anadolu Lisesi Mezunu",
+    cat: "Eğitim",
     photo: "images/hatice-kubra-cicek.jpg"
+  },
+  {
+    id: 11,
+    slug: "yigit-aydin",
+    title: "Geç Kalmışlık Hissi",
+    date: "2027-01-16T11:30",
+    place: EVENT_VENUE,
+    speaker: "Yiğit Aydın",
+    role: "Şehremini Anadolu Lisesi Öğrencisi",
+    cat: "Psikoloji",
+    photo: "images/yigit-aydin.jpg"
   },
   {
     id: 12,
@@ -110,30 +132,8 @@ export const EVENTS = [
     date: "2027-01-16T15:45",
     place: EVENT_VENUE,
     speaker: "Mert Arslan",
-    role: "Öğrenci",
-    cat: "-",
+    role: "Şehremini Anadolu Lisesi Öğrencisi",
+    cat: "Yapay Zeka",
     photo: "images/mert-arslan.jpg"
-  },
-  {
-    id: 11,
-    slug: "yigit-aydin",
-    title: "Konuşma başlığı yakında",
-    date: "2027-01-16T11:30",
-    place: EVENT_VENUE,
-    speaker: "Yiğit Aydın",
-    role: "Öğrenci",
-    cat: "-",
-    photo: "images/yigit-aydin.jpg"
-  },
-  {
-    id: 7,
-    slug: "jale-balci",
-    title: "Konuşma başlığı yakında",
-    date: "2027-01-16T17:00",
-    place: EVENT_VENUE,
-    speaker: "Jale Balcı",
-    role: "Şef / Yazar",
-    cat: "Sanat & Kültür",
-    photo: "images/jale-balci.jpg"
   }
 ];
