@@ -1,0 +1,61 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Ana sayfa -->
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Hakkında -->
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/hakkinda.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Konuşmacılar -->
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar.html</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Konuşmacı detayları -->
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/ali-osman-buyukkarabacak.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/burak-aydin.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/burak-seven.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/dogan-erbahar.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/hatice-kubra-cicek.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/jale-balci.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/mert-arslan.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/mert-tanal.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/murat-aygen.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/yigit-aydin.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/yunus-kocaoglu.html</loc>
+  </url>
+  <url>
+    <loc>https://tedxsehreminianadolulisesiyouth.com/konusmacilar/zeynep-gayhan.html</loc>
+  </url>
+
+</urlset>
